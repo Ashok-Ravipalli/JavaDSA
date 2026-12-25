@@ -1,3 +1,6 @@
+/*
+Find the Thrid largest Element in an Array
+ */
 public class ThridLargest {
 
     public static int getThridLarget(int[]arr){
