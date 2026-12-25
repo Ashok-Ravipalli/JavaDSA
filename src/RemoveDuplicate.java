@@ -1,8 +1,7 @@
-import java.util.Arrays;
-
 /*
 Remove duplicates from a sorted Array
  */
+import java.util.Arrays;
 public class RemoveDuplicate {
 
     public static int removeDuplicate(int[] arr){
